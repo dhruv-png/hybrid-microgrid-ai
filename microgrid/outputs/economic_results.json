@@ -1,0 +1,98 @@
+{
+  "Krishnagiri": {
+    "district": "Krishnagiri",
+    "capex_gross_cr": 7.918,
+    "subsidy_cr": 1.291,
+    "capex_net_cr": 6.627,
+    "ann_opex_lakh": 16.76,
+    "bio_fuel_lakh": 5.83,
+    "solar_mwh": 914.4,
+    "wind_mwh": 217.3,
+    "bio_mwh": 525.6,
+    "served_mwh": 1245.6,
+    "LCOE_gross": 7.14,
+    "LCOE_net": 6.61,
+    "NPV_cr": 1.61,
+    "payback_yr": 8.0,
+    "co2_saved_t": 827.2,
+    "carbon_cr_lakh": 6.62,
+    "lcoe_bd": {
+      "Capital": 5.2,
+      "O&M": 0.88,
+      "Biomass Fuel": 0.47,
+      "Replacement": 0.68
+    },
+    "capex_bd": {
+      "Solar PV": 17.0,
+      "Wind": 18.9,
+      "Biomass": 10.4,
+      "BESS": 37.4,
+      "Inverter": 3.2,
+      "Civil": 13.0
+    }
+  },
+  "Tirunelveli": {
+    "district": "Tirunelveli",
+    "capex_gross_cr": 11.843,
+    "subsidy_cr": 1.651,
+    "capex_net_cr": 10.191,
+    "ann_opex_lakh": 19.89,
+    "bio_fuel_lakh": 4.66,
+    "solar_mwh": 716.4,
+    "wind_mwh": 1646.8,
+    "bio_mwh": 420.5,
+    "served_mwh": 1723.4,
+    "LCOE_gross": 7.52,
+    "LCOE_net": 6.98,
+    "NPV_cr": 1.73,
+    "payback_yr": 8.6,
+    "co2_saved_t": 1170.6,
+    "carbon_cr_lakh": 9.37,
+    "lcoe_bd": {
+      "Capital": 5.78,
+      "O&M": 0.88,
+      "Biomass Fuel": 0.27,
+      "Replacement": 0.67
+    },
+    "capex_bd": {
+      "Solar PV": 9.0,
+      "Wind": 31.7,
+      "Biomass": 5.6,
+      "BESS": 37.5,
+      "Inverter": 3.2,
+      "Civil": 13.0
+    }
+  },
+  "Dharmapuri": {
+    "district": "Dharmapuri",
+    "capex_gross_cr": 5.92,
+    "subsidy_cr": 0.96,
+    "capex_net_cr": 4.96,
+    "ann_opex_lakh": 16.29,
+    "bio_fuel_lakh": 6.99,
+    "solar_mwh": 689.8,
+    "wind_mwh": 100.3,
+    "bio_mwh": 630.7,
+    "served_mwh": 1253.3,
+    "LCOE_gross": 5.67,
+    "LCOE_net": 5.14,
+    "NPV_cr": 3.33,
+    "payback_yr": 5.9,
+    "co2_saved_t": 823.7,
+    "carbon_cr_lakh": 6.59,
+    "lcoe_bd": {
+      "Capital": 3.87,
+      "O&M": 0.74,
+      "Biomass Fuel": 0.56,
+      "Replacement": 0.56
+    },
+    "capex_bd": {
+      "Solar PV": 16.6,
+      "Wind": 12.7,
+      "Biomass": 16.7,
+      "BESS": 37.5,
+      "Inverter": 3.5,
+      "Civil": 13.0
+    }
+  }
+}

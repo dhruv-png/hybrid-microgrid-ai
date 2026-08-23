@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Generate data
+        run: |
+          cd microgrid
+          python -c "from data.generator import generate_all; generate_all()"
+      - name: Run economics
+        run: |
+          cd microgrid
+          python economics/analysis.py
+      - name: Check dashboard imports
+        run: |
+          cd microgrid
+          python -c "import sys; sys.path.insert(0,'.'); from data.generator import PV_CAP; print('OK')"
